@@ -1,5 +1,5 @@
 ﻿# GyanSensai
-Project Title: #GyanSensai – Your Personal AI Learning Mentor
+Project Title: GyanSensai – Your Personal AI Learning Mentor
 Overview:
 GyanSensai (blending Gyan, meaning knowledge, and Sensei, meaning master/teacher) is an intelligent, AI-powered educational assistant designed to make personalized learning accessible and engaging. Built to act as a 24/7 digital tutor, GyanSensai helps students and lifelong learners break down complex concepts, generate custom study plans, and get instant, step-by-step explanations tailored to their pace.
 Key Features:
